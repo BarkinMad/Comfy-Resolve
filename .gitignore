@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Type / lint caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# LLM build artifacts (internal)
+.llm/
+blocks/
+*.spec.md
+DONOTREADME.txt
+TODO.txt
+
+# Jujutsu
+.jj/
+
+# Config file — may contain API keys, never commit
+# (the file lives at ~/.config/comfy-resolve/config.toml so
+#  it won't be here anyway, but just in case)
+config.toml
+
+# OS
+.DS_Store
+Thumbs.db

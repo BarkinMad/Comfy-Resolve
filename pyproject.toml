@@ -1,0 +1,51 @@
+[project]
+name = "comfy-resolve"
+version = "0.1.0"
+description = "ComfyUI Workflow Dependency Resolver — automatically find and download every model a workflow needs"
+authors = [{ name = "YOUR_NAME", email = "YOUR_EMAIL" }]
+readme = "README.md"
+license = { text = "MIT" }
+keywords = ["comfyui", "stable-diffusion", "models", "downloader", "workflow"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "rich>=13.0",
+    "typer>=0.9",
+    "requests>=2.28",
+    "rapidfuzz>=3.0",
+    "huggingface-hub>=0.20",
+    "toml>=0.10",
+]
+requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://github.com/YOUR_USERNAME/comfy-resolve"
+Issues = "https://github.com/YOUR_USERNAME/comfy-resolve/issues"
+
+[project.scripts]
+comfy-resolve = "comfy_resolve.cli:app"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["comfy_resolve*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
